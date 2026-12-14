@@ -59,7 +59,7 @@ export default function Login({ onAuth }) {
         <motion.button className="btn primary wide" whileTap={{ scale: 0.97 }} disabled={busy}>
           {busy ? 'Please wait…' : mode === 'login' ? 'Sign in' : 'Create account'}
         </motion.button>
-        {mode === 'login' && <small className="hint">Demo account: admin / admin123</small>}
+        
       </form>
     </main>
   );
