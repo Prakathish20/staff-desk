@@ -1,0 +1,18 @@
+-- Optional: the app creates these tables automatically on first start.
+CREATE DATABASE IF NOT EXISTS staff_desk;
+USE staff_desk;
+CREATE TABLE IF NOT EXISTS users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  username VARCHAR(60) NOT NULL UNIQUE,
+  password_hash VARCHAR(100) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE IF NOT EXISTS employees (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  email VARCHAR(120) NOT NULL,
+  role VARCHAR(80) NOT NULL,
+  department VARCHAR(80) NOT NULL,
+  status VARCHAR(20) NOT NULL DEFAULT 'Active',
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
